@@ -1,0 +1,6 @@
+{
+  "name": "Yuu Shop Chuyên Ship Hàng Quốc Tế",
+  "description": "Website đặt hàng nước ngoài với hệ thống quản trị đơn hàng, người dùng và bài viết chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
